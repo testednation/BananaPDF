@@ -1,0 +1,6 @@
+{
+  "name": "Banana PDF",
+  "description": "Banana PDF is a fast Android PDF viewer, editor, XFA form inspector, font & resource extractor, k2pdfopt reflow engine, and on-device ML Kit OCR studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
